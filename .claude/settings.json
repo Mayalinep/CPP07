@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls /Users/maya/Documents/obsidian/Second_brain)",
+      "Read(//Users/maya/Documents/obsidian/Second_brain/**)"
+    ],
+    "additionalDirectories": [
+      "/Users/maya/Documents/obsidian/Second_brain/20 - Apprentissage/Dev",
+      "/Users/maya/Documents/obsidian/Second_brain/30 - Connaissances/Patterns",
+      "/Users/maya/Documents/obsidian/Second_brain/20 - Apprentissage/Langages/C++"
+    ]
+  }
+}
